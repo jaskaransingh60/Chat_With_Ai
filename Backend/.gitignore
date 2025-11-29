@@ -1,0 +1,42 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# Environment Files (NEVER push)
+.env
+.env.*.local
+.env.local
+.env.production
+.env.development
+
+# Build Outputs
+dist/
+build/
+.next/
+out/
+coverage/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Cache
+.cache/
+.next/
+.vite/
+.temp/
+*.tsbuildinfo
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Optional
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
