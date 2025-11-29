@@ -21,7 +21,7 @@ const Login = () => {
 
         console.log(form);
 
-        axios.post("http://localhost:3000/api/auth/login", {
+        axios.post("https://chat-with-ai-t9fo.onrender.com/api/auth/login", {
             email: form.email,
             password: form.password
         },
